@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro - Dashboard</title>
+
+  <!-- Google Fonts: Inter & Material Symbols Outlined -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=swap" rel="stylesheet">
+
+  <!-- Foglio di stile principale -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header fisso in alto -->
+  <header class="app-header">
+    <div class="header-content">
+      <div class="brand">
+        <span class="material-symbols-outlined brand-icon">timer</span>
+        <span class="brand-name">Pomodoro</span>
+      </div>
+      <div class="avatar" aria-label="Profilo utente">M</div>
+    </div>
+  </header>
+
+  <!-- Contenuto principale centrato -->
+  <main class="container">
+
+    <!-- Saluto e badge motivazionale -->
+    <section class="greeting-section">
+      <div>
+        <h1 class="greeting-title">Bentornato, Marco</h1>
+        <p class="greeting-subtitle">Pronto per un'altra sessione di focus?</p>
+      </div>
+      <div class="streak-badge" title="Serie attiva">
+        <span class="material-symbols-outlined icon-filled">local_fire_department</span>
+      </div>
+    </section>
+
+    <!-- Card Progresso Odierno -->
+    <section class="card progress-card">
+      <div class="card-header">
+        <span class="section-label">Progresso Odierno</span>
+        <span class="pill-badge">3 / 4 completati</span>
+      </div>
+
+      <div class="progress-body">
+        <!-- Anello di progresso SVG -->
+        <div class="progress-ring-wrapper">
+          <svg class="progress-ring" viewBox="0 0 100 100">
+            <circle class="ring-bg" cx="50" cy="50" r="40"></circle>
+            <circle class="ring-fill" cx="50" cy="50" r="40"></circle>
+          </svg>
+          <span class="progress-percent">75%</span>
+        </div>
+
+        <div class="progress-text">
+          <h2>Quasi al traguardo!</h2>
+          <p>Ti manca solo un pomodoro per raggiungere l'obiettivo giornaliero di 120 minuti.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione Sessione In Corso -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">In Corso</h2>
+        <span class="status-indicator" id="status-badge">
+          <span class="status-dot"></span>
+          <span id="status-text">In pausa</span>
+        </span>
+      </div>
+
+      <div class="card active-session-card">
+        <div class="session-info">
+          <div class="session-icon-box">
+            <span class="material-symbols-outlined icon-filled" id="active-icon">code</span>
+          </div>
+          <div>
+            <h3 class="session-title" id="active-title">Coding Sprint</h3>
+            <p class="session-meta">
+              <span id="timer-display">25:00</span> min • <span id="active-subtitle">React Component</span>
+            </p>
+          </div>
+        </div>
+
+        <button class="play-btn" id="toggle-timer-btn" aria-label="Avvia o metti in pausa il timer">
+          <span class="material-symbols-outlined icon-filled" id="toggle-icon">play_arrow</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Sezione Avvio Rapido -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Avvio Rapido</h2>
+        <a href="#" class="text-link">Vedi tutti</a>
+      </div>
+
+      <div class="quick-grid">
+        <!-- Card 1: Studio Deep Work -->
+        <button class="card quick-card" data-title="Studio Deep Work" data-subtitle="Massima concentrazione" data-minutes="50" data-icon="menu_book">
+          <div class="quick-card-top">
+            <div class="quick-icon-box amber">
+              <span class="material-symbols-outlined icon-filled">menu_book</span>
+            </div>
+            <span class="duration-tag">50m</span>
+          </div>
+          <div class="quick-card-body">
+            <h3>Studio Deep Work</h3>
+            <p>Massima concentrazione</p>
+          </div>
+        </button>
+
+        <!-- Card 2: Lettura -->
+        <button class="card quick-card" data-title="Lettura" data-subtitle="Articoli & Saggi" data-minutes="20" data-icon="auto_stories">
+          <div class="quick-card-top">
+            <div class="quick-icon-box terracotta">
+              <span class="material-symbols-outlined icon-filled">auto_stories</span>
+            </div>
+            <span class="duration-tag">20m</span>
+          </div>
+          <div class="quick-card-body">
+            <h3>Lettura</h3>
+            <p>Articoli &amp; Saggi</p>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Pulsante Crea Nuovo Timer -->
+    <button class="cta-btn" id="new-timer-btn">
+      <span class="material-symbols-outlined">add_circle</span>
+      Crea Nuovo Timer
+    </button>
+
+  </main>
+
+  <!-- Barra di navigazione inferiore -->
+  <nav class="bottom-nav" aria-label="Navigazione principale">
+    <div class="nav-container">
+      <a href="#" class="nav-item active">
+        <span class="material-symbols-outlined">dashboard</span>
+        <span>Dashboard</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="material-symbols-outlined">timer</span>
+        <span>Timer</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="material-symbols-outlined">checklist</span>
+        <span>Attività</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="material-symbols-outlined">bar_chart</span>
+        <span>Statistiche</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Modale Crea Nuovo Timer -->
+  <div class="modal-backdrop" id="new-timer-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="modal-title">Crea Nuovo Timer</h2>
+        <button type="button" class="modal-close-btn" id="close-modal-btn" aria-label="Chiudi modale">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <form class="modal-form" id="new-timer-form">
+        <div class="form-group">
+          <label for="timer-title-input">Titolo sessione</label>
+          <input type="text" id="timer-title-input" placeholder="es. Studio Algoritmo" required maxlength="40">
+        </div>
+
+        <div class="form-group">
+          <label for="timer-subtitle-input">Nota o categoria</label>
+          <input type="text" id="timer-subtitle-input" placeholder="es. Focus intenso" maxlength="50">
+        </div>
+
+        <div class="form-group">
+          <label for="timer-minutes-input">Durata (minuti)</label>
+          <input type="number" id="timer-minutes-input" value="25" min="1" max="180" required>
+        </div>
+
+        <div class="form-group">
+          <span class="form-label">Icona</span>
+          <div class="icon-picker" id="icon-picker" role="radiogroup" aria-label="Seleziona icona">
+            <button type="button" class="icon-option active" data-icon="timer" aria-pressed="true" title="Timer">
+              <span class="material-symbols-outlined icon-filled">timer</span>
+            </button>
+            <button type="button" class="icon-option" data-icon="code" aria-pressed="false" title="Codice">
+              <span class="material-symbols-outlined icon-filled">code</span>
+            </button>
+            <button type="button" class="icon-option" data-icon="menu_book" aria-pressed="false" title="Studio">
+              <span class="material-symbols-outlined icon-filled">menu_book</span>
+            </button>
+            <button type="button" class="icon-option" data-icon="auto_stories" aria-pressed="false" title="Lettura">
+              <span class="material-symbols-outlined icon-filled">auto_stories</span>
+            </button>
+            <button type="button" class="icon-option" data-icon="brush" aria-pressed="false" title="Design">
+              <span class="material-symbols-outlined icon-filled">brush</span>
+            </button>
+            <button type="button" class="icon-option" data-icon="fitness_center" aria-pressed="false" title="Allenamento">
+              <span class="material-symbols-outlined icon-filled">fitness_center</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="cancel-modal-btn">Annulla</button>
+          <button type="submit" class="btn-primary">Crea Timer</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
