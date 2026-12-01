@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {darkMode: "class",theme: {extend: {"colors": {"primary-container": "#ff5447", "primary-fixed": "#ffdad5", "on-background": "#fbdbd7", "on-error": "#690005", "tertiary-fixed-dim": "#f5bc7e", "on-primary-fixed-variant": "#930007", "primary": "#ffb4aa", "primary-fixed-dim": "#ffb4aa", "secondary": "#ffb4aa", "background": "#1f0f0d", "on-surface-variant": "#e5bdb8", "on-primary-fixed": "#410001", "on-secondary-container": "#ff9a8e", "on-tertiary-container": "#3f2300", "on-secondary-fixed": "#410002", "inverse-on-surface": "#3f2c29", "surface-container": "#2c1b19", "on-surface": "#fbdbd7", "surface-container-low": "#281715", "tertiary-fixed": "#ffddbb", "tertiary": "#f5bc7e", "on-secondary-fixed-variant": "#87201a", "secondary-fixed-dim": "#ffb4aa", "surface-bright": "#483432", "tertiary-container": "#b9874e", "inverse-surface": "#fbdbd7", "surface-container-high": "#382523", "surface": "#1f0f0d", "on-error-container": "#ffdad6", "on-primary": "#690004", "surface-container-lowest": "#190a08", "on-secondary": "#660607", "error": "#ffb4ab", "outline-variant": "#5c403c", "inverse-primary": "#bd0e12", "surface-variant": "#44302d", "error-container": "#93000a", "surface-tint": "#ffb4aa", "secondary-fixed": "#ffdad5", "on-tertiary-fixed": "#2b1700", "surface-container-highest": "#44302d", "on-tertiary-fixed-variant": "#653e0b", "secondary-container": "#87201a", "on-primary-container": "#5c0003", "surface-dim": "#1f0f0d", "on-tertiary": "#482900", "outline": "#ac8884"},"borderRadius": {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},"spacing": {"space-lg": "1.5rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "margin": "2rem", "space-xs": "0.25rem", "space-md": "1rem", "gutter": "1.5rem"},"fontFamily": {"headline-sm": ["Inter"], "headline-md": ["Inter"], "body-lg": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], "display-timer": ["Inter"], "headline-lg": ["Inter"], "display-timer-mobile": ["Inter"]}}}};</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Pomodoro Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1z0VJXcoWMis1Xpx7WbaA51q1OCfJ0iQrU-R7GbRQVn0h3BcsAqML20-knZ4q3BEwHqmftSbqKtrZDEGl4CqSlEYkAa_4XIbq4tWzuikoJ7Y8CmWCkxYz8Cvkj0qdktkqAtHG4teiiUXTKFx2NxlLmz5FNwkMPtA8U_S_HuhAzw-W1KqllmknP8HEaQqsRg4etzP8KwkZMtvDFWPnxu9mZPlJUTNrBwhHzwiFak4"/><span class="font-headline-md text-on-surface tracking-tight">Pomodoro</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZZ5mbR4fsbsKId7waJNZ65T-Im-DHNEelM0Y8VDLJ_ohqFuP2uxY6zpElH3zmv0i8va8iULHK94kCtHizGvGKZL34a2SIG8oRJrhAouVgrRdVnMoQkeLloF6K5hYjUXeiGvwDOqAyfmh-53D-goumlYVmaFchvkDXe3rPQUSz-6ho87TCbRJGk0ZlD4XOQrjNvvv047RXKKYGWIRnS8gvxRc2p7cO0_ntckucW2Q"/></div></header><main class="flex flex-col relative w-full px-gutter pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full pb-20">
+<!-- Top Greeting & Motivation Banner -->
+<div class="flex items-center justify-between mb-space-lg pt-space-md">
+<div>
+<h2 class="font-headline-lg-mobile text-on-surface">Bentornato, Marco</h2>
+<p class="font-body-md text-on-surface-variant">Pronto per un'altra sessione di focus?</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+</div>
+<!-- Daily Progress Card (Bento Mosaic style) -->
+<div class="bg-surface-container rounded-xl p-space-lg mb-space-lg shadow-xl relative overflow-hidden flex flex-col justify-between">
+<div class="absolute -right-10 -bottom-10 w-40 h-40 bg-primary/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="text-label-md uppercase tracking-wider text-on-surface-variant font-medium">Progresso Odierno</span>
+<span class="text-xs px-space-sm py-space-xs bg-primary-container/20 text-primary-fixed rounded-full font-medium">3 / 4 completati</span>
+</div>
+<div class="flex items-center gap-space-lg">
+<!-- Circular Progress Ring (SVG) -->
+<div class="relative w-24 h-24 flex items-center justify-center shrink-0">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle class="text-surface-container-highest" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary-container" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="62.8" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute flex flex-col items-center justify-center text-center">
+<span class="font-headline-md text-on-surface">75%</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs min-w-0">
+<h3 class="font-headline-sm text-on-surface truncate">Quasi al traguardo!</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Ti manca solo un pomodoro per raggiungere l'obiettivo giornaliero di 120 minuti.</p>
+</div>
+</div>
+</div>
+<!-- Active Session Preview Card -->
+<div class="mb-space-lg">
+<div class="flex items-center justify-between mb-space-md">
+<h3 class="font-headline-sm text-on-surface">In Corso</h3>
+<span class="flex items-center gap-space-xs text-xs text-primary font-medium animate-pulse">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+        Attivo
+      </span>
+</div>
+<div class="bg-surface-container-high rounded-xl p-space-md shadow-lg flex items-center justify-between border-l-4 border-primary-container">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">code</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-on-surface">Coding Sprint</h4>
+<p class="font-body-md text-on-surface-variant">25:00 min • React Component</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-md active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">pause</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick-Start Timer Cards (Grid) -->
+<div class="mb-space-lg">
+<div class="flex items-center justify-between mb-space-md">
+<h3 class="font-headline-sm text-on-surface">Avvio Rapido</h3>
+<a class="text-label-md text-primary hover:underline" href="#">Vedi tutti</a>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<!-- Card 1: Studio Deep Work -->
+<div class="bg-surface-container rounded-xl p-space-md flex flex-col justify-between shadow-md hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="flex items-start justify-between mb-space-md">
+<div class="w-10 h-10 rounded-lg bg-tertiary-container/30 text-tertiary flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">50m</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-on-surface mb-space-xs">Studio Deep Work</h4>
+<p class="font-body-md text-on-surface-variant text-xs">Massima concentrazione</p>
+</div>
+</div>
+<!-- Card 2: Lettura -->
+<div class="bg-surface-container rounded-xl p-space-md flex flex-col justify-between shadow-md hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="flex items-start justify-between mb-space-md">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/35 text-secondary-fixed-dim flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">20m</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-on-surface mb-space-xs">Lettura</h4>
+<p class="font-body-md text-on-surface-variant text-xs">Articoli & Saggi</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Add New Timer Button -->
+<button class="w-full py-space-md px-space-lg bg-primary-container text-on-primary-container rounded-xl font-headline-sm flex items-center justify-center gap-space-sm shadow-lg hover:opacity-95 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">add_circle</span>
+    Crea Nuovo Timer
+  </button>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="bg-primary-container text-on-primary-container font-bold"><div class="flex justify-around items-center h-20 px-space-sm"><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs w-16 h-16 transition-all rounded-full bg-primary-container text-on-primary-container font-bold" data-path="dashboard" href="#"><span class="material-symbols-outlined">dashboard</span><span class="text-label-md">Dashboard</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all rounded-full" data-path="timer-focus" href="#"><span class="material-symbols-outlined">timer</span><span class="text-label-md">Timer</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all rounded-full" data-path="attivita" href="#"><span class="material-symbols-outlined">checklist</span><span class="text-label-md">Attività</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all rounded-full" data-path="statistiche" href="#"><span class="material-symbols-outlined">bar_chart</span><span class="text-label-md">Statistiche</span></a></div></nav></body></html>
