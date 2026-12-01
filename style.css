@@ -2,27 +2,27 @@
    1. DESIGN TOKENS (da ref/DESIGN.md)
    ========================================= */
 :root {
-  /* Colori di superficie */
-  --surface: #1f0f0d;
-  --surface-container: #2c1b19;
-  --surface-container-high: #382523;
-  --surface-container-highest: #44302d;
+  /* Colori di superficie (palette fredda) */
+  --surface: #0d131a;
+  --surface-container: #161f29;
+  --surface-container-high: #1f2b38;
+  --surface-container-highest: #293848;
 
   /* Testi */
-  --on-surface: #fbdbd7;
-  --on-surface-variant: #e5bdb8;
+  --on-surface: #e2ecf5;
+  --on-surface-variant: #9db0c4;
 
   /* Colori principali e accenti */
-  --primary: #ffb4aa;
-  --primary-container: #ff5447;
-  --on-primary-container: #5c0003;
-  --primary-fixed: #ffdad5;
+  --primary: #93c5fd;
+  --primary-container: #38bdf8;
+  --on-primary-container: #06283d;
+  --primary-fixed: #dbeafe;
 
-  --secondary-container: #87201a;
-  --secondary-fixed-dim: #ffb4aa;
+  --secondary-container: #1e3a5f;
+  --secondary-fixed-dim: #7dd3fc;
 
-  --tertiary: #f5bc7e;
-  --tertiary-container: #b9874e;
+  --tertiary: #5eead4;
+  --tertiary-container: #0f766e;
 
   /* Spaziature e raggi */
   --space-xs: 0.25rem;
@@ -67,7 +67,7 @@ body {
   left: 0;
   right: 0;
   z-index: 50;
-  background-color: rgba(31, 15, 13, 0.85);
+  background-color: rgba(13, 19, 26, 0.85);
   backdrop-filter: blur(12px);
 }
 
@@ -197,7 +197,7 @@ body {
   font-weight: 500;
   padding: var(--space-xs) var(--space-sm);
   border-radius: var(--radius-full);
-  background-color: rgba(255, 84, 71, 0.2);
+  background-color: rgba(56, 189, 248, 0.2);
   color: var(--primary-fixed);
 }
 
@@ -316,7 +316,7 @@ body {
   width: 3rem;
   height: 3rem;
   border-radius: var(--radius-md);
-  background-color: rgba(255, 84, 71, 0.2);
+  background-color: rgba(56, 189, 248, 0.2);
   color: var(--primary);
   display: flex;
   align-items: center;
@@ -413,12 +413,12 @@ body {
 }
 
 .quick-icon-box.amber {
-  background-color: rgba(185, 135, 78, 0.3);
+  background-color: rgba(15, 118, 110, 0.3);
   color: var(--tertiary);
 }
 
 .quick-icon-box.terracotta {
-  background-color: rgba(135, 32, 26, 0.35);
+  background-color: rgba(30, 58, 95, 0.35);
   color: var(--secondary-fixed-dim);
 }
 
@@ -457,7 +457,7 @@ body {
   justify-content: center;
   gap: var(--space-sm);
   cursor: pointer;
-  box-shadow: 0 8px 20px rgba(255, 84, 71, 0.25);
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.25);
   transition: opacity 0.15s ease, transform 0.15s ease;
 }
 
@@ -478,7 +478,7 @@ body {
   left: 0;
   right: 0;
   z-index: 50;
-  background-color: rgba(31, 15, 13, 0.92);
+  background-color: rgba(13, 19, 26, 0.92);
   backdrop-filter: blur(12px);
   border-top: 1px solid rgba(255, 255, 255, 0.05);
 }
@@ -542,7 +542,7 @@ body {
   width: 100%;
   max-width: 440px;
   background-color: var(--surface-container);
-  border: 1px solid rgba(255, 180, 170, 0.12);
+  border: 1px solid rgba(147, 197, 253, 0.12);
   border-radius: var(--radius-lg);
   padding: var(--space-lg);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
@@ -602,7 +602,7 @@ body {
 .form-group input {
   width: 100%;
   padding: 0.75rem 0.875rem;
-  border: 1px solid rgba(255, 180, 170, 0.14);
+  border: 1px solid rgba(147, 197, 253, 0.14);
   border-radius: var(--radius-md);
   background-color: var(--surface-container-high);
   color: var(--on-surface);
@@ -613,12 +613,12 @@ body {
 }
 
 .form-group input::placeholder {
-  color: rgba(229, 189, 184, 0.5);
+  color: rgba(157, 176, 196, 0.5);
 }
 
 .form-group input:focus {
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(255, 180, 170, 0.18);
+  box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.18);
 }
 
 .icon-picker {
@@ -632,7 +632,7 @@ body {
   align-items: center;
   justify-content: center;
   height: 44px;
-  border: 1px solid rgba(255, 180, 170, 0.12);
+  border: 1px solid rgba(147, 197, 253, 0.12);
   border-radius: var(--radius-md);
   background-color: var(--surface-container-high);
   color: var(--on-surface-variant);
@@ -670,7 +670,7 @@ body {
 }
 
 .btn-secondary {
-  border: 1px solid rgba(255, 180, 170, 0.2);
+  border: 1px solid rgba(147, 197, 253, 0.2);
   background-color: transparent;
   color: var(--on-surface-variant);
 }
